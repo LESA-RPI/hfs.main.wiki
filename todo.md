@@ -1,0 +1,15 @@
+- Test if the angle of the sensor/light pair matters (really, we just care if it works with ~0 degrees).
+- Get bluetooth connectivity and data transfer between two PIs (controller + sensor) working.
+- Do an inventory/check of electrical components and connections to ensure the previous team is using components, connections, and power as according to the proper specs.
+- Test/ask if 3x3 LED lights are as effective as 3x4 LED lights.
+- Look into the proper timings for the photosensor; make the accuracy an option in the code.
+- Begin designing and creating the ‘flashlight’ sensor model.
+- Look into a way for the sensor PIs to quickly pair with the controller PIs (button press?)
+- Get bluetooth data transfer between multiple PIs (controller <-> sensor and sensor <-> sensor <-> controller) working.
+- Create a database + server for the controller PI to send its data to (controller + server).
+- Create a simple, frontend, real-time UI for the data (this should be on the controller).
+- Create an API for the database server.
+- Create a frontend application to view, export, and analyze the data from the server (GitHub Pages?).
+- Implement a standard deviation filter for noise smoothing and report the average?
+- Implement cross-validation of the final time series.
+- Do a noise validation test of the sensor when completed. 
