@@ -18,6 +18,7 @@
 ## Photodiode Testing
 - [ ] Effects of angle on photodiode detection
 - [ ] Effects of delay time on photodiode detection
+- [ ] Effects on rise time delay above 20ns on photodiode readings
 - [ ] Photodiode field of view inventory
 
 ## Design
@@ -47,6 +48,11 @@
 - [ ] API for the database server
 - [ ] Realtime data display UI for the controller
 - [ ] Fontend application to view, export, and analyze the data from the server/database (Github Pages?)
+
+## System Control
+- [ ] Input a sampling frequency
+ - [ ] System should auto-detect if it is over the limit and warn the user
+ - [ ] System should auto-calculate how long the lights should be on for
 
 ## Final Testing
 - [ ] Noise validation
