@@ -1,4 +1,4 @@
-# Research
+## Research
 - [ ] Should a 520nm photodiode be tested?
 - [ ] New photodiode manufacturer
 - [ ] How to increase the field of view (FOV) of a photodiode
@@ -7,18 +7,19 @@
 - [ ] Can we reduce the number of LEDs?
 - [ ] What standards does Cornell use for data access that we need to adhere to?
 
-# Documentation
+## Documentation
 - [X] Collect datasheets on all current parts
 
-# Electrical
+## Electrical
 - [ ] Check that the current layout meets all documented spec. sheets
+- [ ] Redesign the circuit to a circular layout
 
-# Photodiode Testing
+## Photodiode Testing
 - [ ] Effects of angle on photodiode detection
 - [ ] Effects of delay time on photodiode detection
 - [ ] Photodiode field of view inventory
 
-# Design
+## Design
 - [X] Sensor-database communication
 - [ ] Powering each individual sensor
 - [ ] Powering to the main unit
@@ -27,8 +28,9 @@
 - [ ] Onboard controller screen
 - [ ] Battery and power housing
 - [ ] Split power from one housing to multiple sensors
+- [ ] Model the device in CAD
 
-# Bluetooth Mesh Network
+## Bluetooth Mesh Network
 - [X] Find a Bluetooth library
 - [X] Basic data transfer between two PIs
 - [ ] Automatic detection, addition, and saving of new nodes to the mesh network
@@ -37,7 +39,7 @@
 - [ ] Public-private key trust after pairing to prevent unwanted nodes on the network
 - [ ] Ensure pairing requests are not constantly sent to non-network devices
 
-# Data Reporting
+## Data Reporting
 - [ ] Standard deviation filter for noise smoothing before reporting the sample average from a sensor
 - [ ] Cross-validation of the final time series
 - [ ] Basic data transfer from controller to database (over Wi-Fi)
@@ -45,5 +47,8 @@
 - [ ] Realtime data display UI for the controller
 - [ ] Fontend application to view, export, and analyze the data from the server/database (Github Pages?)
 
-# Final Testing
+## Final Testing
 - [ ] Noise validation
+
+## Other
+- [ ] Name the project
