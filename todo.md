@@ -25,6 +25,8 @@
 - [ ] 'Flashlight' housing unit (waterproof)
 - [ ] Mounting mechanism (hanging cable?)
 - [ ] Onboard controller screen
+- [ ] Battery and power housing
+- [ ] Split power from one housing to multiple sensors
 
 # Bluetooth Mesh Network
 - [X] Find a Bluetooth library
