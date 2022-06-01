@@ -13,6 +13,7 @@
 ## Electrical
 - [ ] Check that the current layout meets all documented spec. sheets
 - [ ] Redesign the circuit to a circular layout
+- [ ] Ensure the previous lock-in apmplifier circuit design is correct
 
 ## Photodiode Testing
 - [ ] Effects of angle on photodiode detection
