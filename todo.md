@@ -1,5 +1,5 @@
 # Research
-- [ ] Should a 540nm photodiode be tested?
+- [ ] Should a 520nm photodiode be tested?
 - [ ] New photodiode manufacturer
 - [ ] How to increase the field of view (FOV) of a photodiode
 - [ ] How to calculate the number of moles of light the plant will get
