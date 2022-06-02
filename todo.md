@@ -16,11 +16,13 @@
 - [ ] Ensure the previous lock-in apmplifier circuit design is correct
 
 ## Photodiode Testing
-- [ ] Effects of angle on photodiode detection
+- [ ] Effects of angle on photodiode detection when the photodiode and LED are facing each other
 - [ ] Effects of delay time on photodiode detection
 - [ ] Effects on rise time delay above 20ns on photodiode readings
 - [ ] Photodiode field of view inventory
 - [ ] Effects of moving the plant in-between measurements
+- [ ] Effects of angle on photodiode detection when photodiode and LED are in the same direction (0d)
+- [ ] Effects of distance from plant on photodiode detection
 
 ## Design
 - [X] Sensor-database communication
