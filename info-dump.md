@@ -35,11 +35,9 @@ Lock-in amplifier?
 Do some noise validation once you have a circuit
 
 BLUETOOTH CONNECTIVITY
-[Bluetooth range](https://blog.nordicsemi.com/getconnected/things-you-should-know-about-bluetooth-range)
 [Sending data over Python using Bluetooth](https://stackoverflow.com/questions/7485750/sending-messages-or-datas-with-bluetooth-via-python)
 
 Need to look into mesh networks
-[Estimate bluetooth range](https://www.bluetooth.com/learn-about-bluetooth/key-attributes/range/)
 
 Mesh Network -> Pi Access Point (with screen capabilities) -> Database (Node API Server w/ frontend webpage)
 
@@ -58,3 +56,5 @@ Something on github pages?
 
 # Links
 [How to test photodiodes](https://www.utmel.com/blog/categories/diodes/how-does-a-photodiode-work#:~:text=and%20solar%20farms.-,VII%20Detection%20Method,-1.%20Resistance%20Measurement)
+[Bluetooth range FAQ](https://blog.nordicsemi.com/getconnected/things-you-should-know-about-bluetooth-range)
+[Estimating bluetooth range](https://www.bluetooth.com/learn-about-bluetooth/key-attributes/range/)
