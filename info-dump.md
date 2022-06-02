@@ -57,4 +57,4 @@ Something on github pages?
 # Links
 [How to test photodiodes](https://www.utmel.com/blog/categories/diodes/how-does-a-photodiode-work#:~:text=and%20solar%20farms.-,VII%20Detection%20Method,-1.%20Resistance%20Measurement)\
 [Bluetooth range FAQ](https://blog.nordicsemi.com/getconnected/things-you-should-know-about-bluetooth-range)\
-[Estimating bluetooth range](https://www.bluetooth.com/learn-about-bluetooth/key-attributes/range/)\
+[Estimating bluetooth range](https://www.bluetooth.com/learn-about-bluetooth/key-attributes/range/)
