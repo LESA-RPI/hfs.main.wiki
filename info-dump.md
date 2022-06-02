@@ -55,3 +55,6 @@ Look at the photo sensor datasheet
 
 UI ideas
 Something on github pages?
+
+# Links
+[How to test photodiodes](https://www.utmel.com/blog/categories/diodes/how-does-a-photodiode-work#:~:text=and%20solar%20farms.-,VII%20Detection%20Method,-1.%20Resistance%20Measurement)
