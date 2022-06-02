@@ -20,6 +20,7 @@
 - [ ] Effects of delay time on photodiode detection
 - [ ] Effects on rise time delay above 20ns on photodiode readings
 - [ ] Photodiode field of view inventory
+- [ ] Effects of moving the plant in-between measurements
 
 ## Design
 - [X] Sensor-database communication
