@@ -1,16 +1,11 @@
 # My menu
-[Overview][home]
-
-[User Manual][usermanual]
-
-[Technical Documentation][techdocs]
-
+[Overview][home]<br/>
+[User Manual][usermanual]<br/>
+[Technical Documentation][techdocs]<br/>
 * [The Sensor][sensor]
 * [BLE and WiFi Communications][communication]
 * [Server UI][ui]
-
-[Research and Results][research]
-
+[Research and Results][research]<br/>
 [Next Steps][next]
 
 [home]: ./Home
