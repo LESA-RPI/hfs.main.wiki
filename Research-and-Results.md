@@ -42,28 +42,15 @@ The other main reason for a decreased flourescence over time is non-photochemica
 
 ## Why It Matters
 
-Chlorophyll flourescence alone is typically a useless value due to the variety of factors that influence it and how it is measured. It is generally given a fake unit, left unitless, or reported in volts (a unit which is extremely device dependent). Becuase of this, if you were given one flourescence measurement and no other information, you could obtain no useful information. However, when you combine multiple measurements (usually in the form of a ratio) at specific times, exitation wavelengths, or emission wavelengths, you can turn flourescence into a more meaningful value. These flourescence ratios have a variety applications in measuring various plant characteristics (such as chlorophyll content, electron transport efficiency, PSII yield, stress, hydration, and nitrogen content) which will be discussed in more detail [later on](#Novel Uses for Flourometry). 
+Chlorophyll flourescence alone is typically a useless value due to the variety of factors that influence it and how it is measured. It is generally given a fake unit, left unitless, or reported in volts (a unit which is extremely device dependent). Becuase of this, if you were given one flourescence measurement and no other information, you could obtain no useful information. However, when you combine multiple measurements (usually in the form of a ratio) at specific times, exitation wavelengths, or emission wavelengths, you can turn flourescence into a more meaningful value. These flourescence ratios have a variety applications in measuring various plant characteristics (such as chlorophyll content, electron transport efficiency, PSII yield, stress, hydration, and nitrogen content) which will be discussed in more detail [later on](#Novel-Uses-for-Flourometry). 
 
-For our purposes, it can also be used as a general indicator of plant health before the plant shows physical symptoms of deterioration. If the relative flourescence of a light adapted plant begins to decrease over time, that is a strong indication that *something* is wrong. This generalization is what led to the first iteration of this project, the FUSSy (shown in [Figure 4](#f4)). This device acted as a flourometer which used an excitation wavelength of 447nm and detected flourescence emission at 680nm and 740nm. While testing the device, it was found that the flourescence response could be used to predict relative growth rates, net assimilation rates, plant area, and leaf area ratio [\[6\]]. However, all of these correlations are species specific and require manual calibration before flourescence readings can be converted to more meaningful values. Thus, as a drop in solution, it can only function as a general indicator.
+For our purposes, it can also be used as a general indicator of plant health before the plant shows physical symptoms of deterioration. If the relative flourescence of a light adapted plant begins to decrease over time, that is a strong indication that *something* is wrong. This generalization is what led to the first iteration of this project, the FUSSy (shown in [Figure 4](#f4)). This device acted as a flourometer which used an excitation wavelength of 447nm and detected flourescence emission at 680nm and 740nm. While testing the device, it was found that the flourescence response could be used to predict relative growth rates, net assimilation rates, plant area, and leaf area ratio [\[6\]]. However, all of these correlations are species specific and require manual calibration before flourescence readings can be converted to more meaningful values. Thus, as a drop in solution, it can only function as a general indicator of plant health.
 
 <a name="f4"></a>
 
 | ![image](img/fussy.png) |
 |:--:|
 | Figure 4:  [\[6\]] |
-
-
-
-
-
-
-
-There are two types of chlorophyll flourescence (A and B). 
-
-https://www.yorku.ca/planters/photosynthesis/2014_08_15_lab_manual_static_html/index.html
-https://rpi.app.box.com/file/967560882971
-https://rpi.app.box.com/file/968051612464 (light absorbtion spectra)
-https://rpi.app.box.com/file/968125645072 (response, traditional parameters and calcs)
 
 ## Flourometry
 
@@ -102,7 +89,11 @@ https://rpi.app.box.com/file/968150736498 (biofeedback system)
 Charts like the one in Figure 3 are extremely useful when determining optimal areas to dose
 
 
-https://doi.org/10.2525/ecb.47.101
+
+https://rpi.app.box.com/file/967560882971
+https://rpi.app.box.com/file/968051612464 (light absorbtion spectra)
+https://rpi.app.box.com/file/968125645072 (response, traditional parameters and calcs)
+
 
 
 [//]: # (References)
