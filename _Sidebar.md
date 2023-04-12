@@ -4,7 +4,7 @@
 [Technical Documentation][techdocs]
 * [The Sensor][sensor]
 * [BLE and WiFi Communications][communication]
-* [Server UI][ui]<br/>
+* [Server UI][ui]
 
 [Research and Results][research]<br/>
 [Next Steps][next]
