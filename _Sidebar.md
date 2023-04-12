@@ -1,8 +1,18 @@
 # My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Overview][home]
+* [User Manual][usermanual]
+* [Technical Documentation] [techdocs]
+	* [The Sensor][sensor]
+	* [BLE and WiFi Communications][communication]
+	* [Server UI][ui]
+* [Research and Results][research]
+* [Next Steps][next]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: ./Home
+[techdocs]: ./Technical-Documentation
+[usermanual]: ./User-Manual
+[sensor]: ./The-Sensor
+[communication]: ./BLE-and-WiFi-Communications
+[ui]: ./The-Server-UI
+[research]: ./Research-and-Results
+[next]: ./Next-Steps
