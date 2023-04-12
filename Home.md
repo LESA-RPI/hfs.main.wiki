@@ -1,1 +1,2 @@
-Welcome to the Horticulture Fluorescence Sensor Project! This wiki is designed to inform project members and users.
+The Horticulture Fluorescence Sensor (HFS) is a remote chlorophyll-A flourescence sensor. It relies 
+

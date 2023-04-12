@@ -1,5 +1,5 @@
 # Table of Contents
-* [Overview][home]
+* [Home][home]
 * [User Manual][usermanual]
 * [Technical Documentation][techdocs]
 	* [The Sensor][sensor]
