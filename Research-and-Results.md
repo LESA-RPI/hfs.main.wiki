@@ -5,6 +5,7 @@ The driving mechanisms that make this project possible are largely driven by a p
 Fluorescence is simply the reemission of absorbed light or other radiation [\[1\]]. In the context of plants, a photosystem will absorb light through a pigment called chlorophyll. Most plants typically have one of two types of this pigment: chlorophyll A or chlorophyll B (other pigments also exist, such as beta-carotene and xanthophyll). Chlorophyll A will typically give plants their blue-green color while chlorophyll B typically gives plants a more yellow-green color, however, chlorophyll A is typically considered the main active pigment for energy absorbtion. This is important as both pigments have different absorbance spectrum, as shown in [Figure 1](#f1). Absorbing a photon means a plant has a chance to gain energy, while a reflected photon gains the plant no energy. Since chlorophyll A has high absorbance in the blue and red spectrums, plants are able to gain the most energy from photons travelling near these wavelength spectra.
 
 <a name="f1"></a>
+
 | ![image](https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Chlorophyll_ab_spectra-en.svg/1024px-Chlorophyll_ab_spectra-en.svg.png) |
 |:--:|
 | Figure 1: Absorbance spectra of both chlorophyll pigments [\[2\]] |
@@ -12,14 +13,16 @@ Fluorescence is simply the reemission of absorbed light or other radiation [\[1\
 Once a photon of a given wavelength (excitation wavelength) has been absorbed by the photosystem, it's energy will be reduced in one of three ways as shown in [Figure 2](#f2): flourescence, heat production (energy loss), or photosynthesis. Because of the energy loss, flouresced photons will have corresponding decrease in wavelength (emission wavelength), which can be measured through [various devices](#Flourometry). The specific mechanics of this energy loss are widely studied and vary slightly depending on species, although it is worth noting that the energy loss is non-constant. [Figure 3](#f3) shows the resulting emission wavelength intensity when subjecting a cucumber leaf to various different excitation frequencies.
 
 <a name="f2"></a>
+
 | ![image](img/chlf_yields.png) |
 |:--:|
-| Figure 2: Diagram of the three ways a photosystem dissapates the energy of a photon [\[3\]] |
+| Figure 2: Diagram of the three ways a photosystem dissapates the energy of an absorbed photon [\[3\]] |
 
 <a name="f3"></a>
+
 | ![image](img/chlf_response.png) |
 |:--:|
-| Figure 3: A flourescence response matrix for a healthy cucumber leaf. Each column represents the full response from an exitation light at a given wavelength. The gray/blue areas represent relatively lower flourescence intensity and the yellow/red areas represent relatively higher flourescence intensity. For example, an exitation wavelength of 600nm has a corresponding flourescence emission peak in the 660-770nm range [\[4\]] |
+| Figure 3: A flourescence response matrix for a healthy cucumber leaf. Each column represents the full response from an exitation light at a given wavelength. The gray/blue areas represent relatively lower flourescence intensity and the yellow/red areas represent relatively higher flourescence intensity. For example, an exitation wavelength of 600nm has a corresponding flourescence emission peak in the 660-770nm range [\[3\]] |
 
 There are two types of chlorophyll flourescence (A and B). 
 
@@ -73,11 +76,8 @@ https://doi.org/10.2525/ecb.47.101
 [//]: # ()
 [\[2\]]: https://en.wikipedia.org/wiki/Chlorophyll_b
 
-[//]: # (Pulse-Amplitude-Modulation Fluorometry and Saturation Pulse Method: An Overview)
-[\[3\]]: http://dx.doi.org/10.1007/978-1-4020-3218-9_11
-
 [//]: # (Chlorophyll Fluorescence Imaging of the Chlorophyll Fluorescence Induction Phenomenon for Plant Health Monitoring)
-[\[4\]]: http://dx.doi.org/10.2525/ecb.47.101
+[\[3\]]: http://dx.doi.org/10.2525/ecb.47.101
 
 [//]: # (References)
 [\[5\]]: ./BLE-and-WiFi-Communications
@@ -101,3 +101,6 @@ https://doi.org/10.2525/ecb.47.101
 [\[11\]]: ./Next-Steps
 
 [//]: # (References)
+
+[//]: # (Pulse-Amplitude-Modulation Fluorometry and Saturation Pulse Method: An Overview)
+[\[30000\]]: http://dx.doi.org/10.1007/978-1-4020-3218-9_11
