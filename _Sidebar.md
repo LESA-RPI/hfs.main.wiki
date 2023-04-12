@@ -1,12 +1,12 @@
 # My menu
 [Overview][home]
-* [User Manual][usermanual]
-* [Technical Documentation][techdocs]
-	* [The Sensor][sensor]
-	* [BLE and WiFi Communications][communication]
-	* [Server UI][ui]
-* [Research and Results][research]
-* [Next Steps][next]
+[User Manual][usermanual]
+[Technical Documentation][techdocs]
+* [The Sensor][sensor]
+* [BLE and WiFi Communications][communication]
+* [Server UI][ui]
+[Research and Results][research]
+[Next Steps][next]
 
 [home]: ./Home
 [techdocs]: ./Technical-Documentation
