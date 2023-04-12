@@ -56,7 +56,6 @@ For our purposes, it can also be used as a general indicator of plant health bef
 
 Measuring the amount of flourescence coming from a plant can be achieved through a variety of means, but at a fundamental level, the light intensity at the flouresced wavelength must be detected.
 
-Overexposure of light
 
 https://en.wikipedia.org/wiki/Fluorometer
 https://en.wikipedia.org/wiki/Fluorescence_spectroscopy

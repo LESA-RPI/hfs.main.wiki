@@ -6,6 +6,7 @@
 	* [BLE and WiFi Communications][communication]
 	* [Server UI][ui]
 * [Research and Results][research]
+* [Design Guidelines][guidelines]
 * [Next Steps][next]
 
 [home]: ./Home
@@ -16,3 +17,4 @@
 [ui]: ./The-Server-UI
 [research]: ./Research-and-Results
 [next]: ./Next-Steps
+[guidelines]: ./Design-Guidelines
