@@ -1,5 +1,5 @@
 # My menu
-* [Overview][home]
+[Overview][home]
 * [User Manual][usermanual]
 * [Technical Documentation][techdocs]
 	* [The Sensor][sensor]
