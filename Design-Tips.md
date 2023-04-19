@@ -23,7 +23,7 @@ If we assume
 
 Then we get the following ratio:
 
-$\frac{ChlF_1}{ChlF_2} = \frac{f(health, species)_1}{f(health, species)_2}\cdot \frac{f(CC)_1}{f(CC)_2}\cdot \frac{f(C_T)_1}{f(C_T)_2}\cdot \frac{f(I_1)_1}{f(I_2)_2}\cdot \frac{f(λ_e_1)_1}{f(λ_e_2)_2}\cdot$
+$\frac{ChlF_1}{ChlF_2} = \frac{f(health, species)_1}{f(health, species)_2}\cdot \frac{f(CC)_1}{f(CC)_2}\cdot \frac{f(C_T)_1}{f(C_T)_2}\cdot \frac{f(I_1)_1}{f(I_2)_2}\cdot \frac{f(λ_{e_1})_1}{f(λ_{e_2})_2}\cdot$
 
 
 CC => canopy coverage in sensing area
