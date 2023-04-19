@@ -15,7 +15,7 @@ For a moment, let's revisit the FUSSy design. The FUSSy design uses a rather ope
 
 One way to potentially avoid this bias is by taking a flourescence ratio (the most common solution to all of our problems). If we assume that the relationship between canopy coverage and flourescence is linear, then we can take two measurements in a small time delta. Since time between measurements is small, we can assume that both values have the same leaf area coverage. Since $ChlF = f(x)\cdot CC$, we can remove canopy coverage from the equation by dividing by another flourescence value. $\frac{ChlF_1}{ChlF_2} = \frac{f(x)_1\cdot CC}{f(x)_2\cdot CC} = \frac{f(x)_1}{f(x)_2}$. ___**If you take one thing away from this section, this is it.**___ If we take two measurements and assume that whatever factors influence flourescence are constant, those two factors cancel out. The equation below displays most of the things likely to impact flourescence.
 
-$ChlF = f(health, species)\cdot f(CC)\cdot f(C_T)\cdot f(I)\cdot f(λ_e)\cdot$
+$$ChlF = f(health, species)\cdot f(CC)\cdot f(C_T)\cdot f(I)\cdot f(λ_e)\cdot$$
 
 If we assume that
 1. $f(C_T)$, $f(CC)$, $f(λ_e)$ are the same function for all plants (does not matter what function)
@@ -23,7 +23,7 @@ If we assume that
 
 Then we get the following ratio:
 
-$\frac{ChlF_1}{ChlF_2} = \frac{f(health, species)_1}{f(health, species)_2}\cdot \frac{f(CC)_1}{f(CC)_2}\cdot \frac{f(C_T)_1}{f(C_T)_2}\cdot \frac{f(I_1)_1}{f(I_2)_2}\cdot \frac{f(λ_{e_{1}})_{1}}{f(λ_{e_{2}})_{2}}$
+$$\frac{ChlF_1}{ChlF_2} = \frac{f(health, species)_1}{f(health, species)_2}\cdot \frac{f(CC)_1}{f(CC)_2}\cdot \frac{f(C_T)_1}{f(C_T)_2}\cdot \frac{f(I_1)_1}{f(I_2)_2}\cdot \frac{f(λ_{e_{1}})_{1}}{f(λ_{e_{2}})_{2}}$$
 
 CC => canopy coverage in sensing area
 C_T => Canopy topography
