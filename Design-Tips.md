@@ -17,14 +17,13 @@ One way to potentially avoid this bias is by taking a flourescence ratio (the mo
 
 $ChlF = f(health, species)\cdot f(CC)\cdot f(C_T)\cdot f(I)\cdot f(λ_e)\cdot$
 
-If we assume 
-1. f(C_T), f(CC), f(λ_e) are the same function for all plants (does not matter what function)
-2. λ_e and I are known
+If we assume that
+1. $f(C_T)$, $f(CC)$, $f(λ_e)$ are the same function for all plants (does not matter what function)
+2. $λ_e$ and $I$ are known
 
 Then we get the following ratio:
 
-$\frac{ChlF_1}{ChlF_2} = \frac{f(health, species)_1}{f(health, species)_2}\cdot \frac{f(CC)_1}{f(CC)_2}\cdot \frac{f(C_T)_1}{f(C_T)_2}\cdot \frac{f(I_1)_1}{f(I_2)_2}\cdot \frac{f(λ_{e_1})_1}{f(λ_{e_2})_2}\cdot$
-
+$ \frac{ChlF_1}{ChlF_2} = \frac{f(health, species)_1}{f(health, species)_2}\cdot \frac{f(CC)_1}{f(CC)_2}\cdot \frac{f(C_T)_1}{f(C_T)_2}\cdot \frac{f(I_1)_1}{f(I_2)_2}\cdot \frac{f(λ_{e_1})_1}{f(λ_{e_2})_2}\cdot $
 
 CC => canopy coverage in sensing area
 C_T => Canopy topography
