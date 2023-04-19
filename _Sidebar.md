@@ -17,4 +17,4 @@
 [ui]: ./The-Server-UI
 [research]: ./Research-and-Results
 [next]: ./Next-Steps
-[guidelines]: ./Design-Guidelines
+[guidelines]: ./Design-Tips
