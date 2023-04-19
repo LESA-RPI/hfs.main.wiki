@@ -39,11 +39,11 @@ $$\frac{ChlF_1}{ChlF_2} = \frac{I_1}{I_2}\cdot \frac{λ_{e_{1}}}{λ_{e_{2}}}$$
 
 You may have noticed that we are no longer measuring plant health, which seems to be quite an issue. The problem here lies in our assumptions: the plant health influences the equations of our variables inequally. In other words, plant health doesn't conviniently seperate out. To show this, we can make a small modification to our equation:
 
-$$\frac{ChlF_1}{ChlF_2} = \frac{f(health, I_1, λ_{e_{1}})_{1}}{f(health, I_2, λ_{e_{2}})_{2}} \frac{I_1}{I_2}\cdot \frac{λ_{e_{1}}}{λ_{e_{2}}}$$
+$$\frac{ChlF_1}{ChlF_2} = \frac{f(health, I_1, λ_{e_{1}})_{1}}{f(health, I_2, λ_{e_{2}})_{2}}\cdot \frac{I_1}{I_2}\cdot \frac{λ_{e_{1}}}{λ_{e_{2}}}$$
 
 Let's make that a little nicer, shall we?
 
-$$\frac{ChlF_1}{ChlF_2} = \frac{health_{I_1, λ_{e_{1}}}}{f(health, I_2, λ_{e_{2}})_{2}} \frac{I_1}{I_2}\cdot \frac{λ_{e_{1}}}{λ_{e_{2}}}$$
+$$\frac{ChlF_1}{ChlF_2} = \frac{health_{I_1, λ_{e_{1}}}}{f(health, I_2, λ_{e_{2}})_{2}}\cdot \frac{I_1}{I_2}\cdot \frac{λ_{e_{1}}}{λ_{e_{2}}}$$
 
 
 CC => canopy coverage in sensing area
