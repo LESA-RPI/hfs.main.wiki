@@ -68,7 +68,7 @@ Some interesting implimentations of flourescence include:
 From this point onward, I will be notating the measured flourescence in a different way. The reasoning behind this can be found in the [Design Tips](./Design-Tips) section, but the notation $ChlF_{λe_{600}, λm_{700}}$ indicates the value of a flourescence reading (in any units) at an excitation frequency of 600nm and flourescence measured at 700nm. The following relationships between flourescence and various plant phenomena have been verified by various studies:
 
 * The ratio $log(\frac{ChlF_{λe_{n}, λm_{735}}}{ChlF_{λe_{n}, λm_{700}}})$ is a relaible indicator of chorophyll content [\[10\]]
-* The ratio $\frac{ChlF_{λe_{637}, λm_{730-780}}}{ChlF_{λe_{637}, λm_{680-690}}}$ can be related to a chorophyll balance index for certain plants  [\[11\]]  [\[12\]]
+* The ratio $\frac{ChlF_{λe_{637}, λm_{730-780}}}{ChlF_{λe_{637}, λm_{680-690}}}$ can be related to a chorophyll balance index for certain plants [\[12\]] [\[11\]]  
 * The ratio $\frac{ChlF_{λe_{515}, λm_{730-780}}}{ChlF_{λe_{637}, λm_{730-780}}}$ can be related to a chorophyll balance index for certain plants  [\[11\]]  [\[12\]]
 * The ratio $log(\frac{ChlF_{λe_{637}, λm_{730-780}}}{ChlF_{λe_{370}, λm_{730-780}}})$ can be related to a flavinol balance index for certain plants  [\[11\]]  [\[12\]]
 * The ratio $\frac{ChlF_{λe_{370}, λm_{730-780}}}{ChlF_{λe_{637}, λm_{680-690}}}$ can be related to a nitrogen balance index for certain plants  [\[11\]]  [\[12\]]
