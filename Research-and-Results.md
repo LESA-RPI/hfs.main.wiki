@@ -68,11 +68,11 @@ Some interesting implimentations of flourescence include:
 From this point onward, I will be notating the measured flourescence in a different way. The reasoning behind this can be found in the [Design Tips](./Design-Tips) section, but the notation $ChlF_{λe_{600}, λm_{700}}$ indicates the value of a flourescence reading (in any units) at an excitation frequency of 600nm and flourescence measured at 700nm. The following relationships between flourescence and various plant phenomena have been verified by various studies:
 
 * The ratio $log(\frac{ChlF_{λe_{n}, λm_{735}}}{ChlF_{λe_{n}, λm_{700}}})$ is a relaible indicator of chorophyll content [\[10\]]
-* The ratio $\frac{ChlF_{λe_{637}, λm_{730-780}}}{ChlF_{λe_{637}, λm_{680-690}}}$ can be related to a chorophyll balance index for certain plants [\[12\]] [\[11\]]  
-* The ratio $\frac{ChlF_{λe_{515}, λm_{730-780}}}{ChlF_{λe_{637}, λm_{730-780}}}$ can be related to a chorophyll balance index for certain plants  [\[11\]]  [\[12\]]
-* The ratio $log(\frac{ChlF_{λe_{637}, λm_{730-780}}}{ChlF_{λe_{370}, λm_{730-780}}})$ can be related to a flavinol balance index for certain plants  [\[11\]]  [\[12\]]
-* The ratio $\frac{ChlF_{λe_{370}, λm_{730-780}}}{ChlF_{λe_{637}, λm_{680-690}}}$ can be related to a nitrogen balance index for certain plants  [\[11\]]  [\[12\]]
-* The ratio $\frac{ChlF_{λe_{515}, λm_{730-780}} * ChlF_{λe_{370}, λm_{730-780}}}{(ChlF_{λe_{637}, λm_{730-780}})^2}$ can be related to a nitrogen balance index for certain plants [\[11\]]  [\[12\]]
+* The ratio $\frac{ChlF_{λe_{637}, λm_{730-780}}}{ChlF_{λe_{637}, λm_{680-690}}}$ can be related to a chorophyll balance index for certain plants  [\[11\]] [\[12\]]
+* The ratio $\frac{ChlF_{λe_{515}, λm_{730-780}}}{ChlF_{λe_{637}, λm_{730-780}}}$ can be related to a chorophyll balance index for certain plants  [\[11\]] [\[12\]]
+* The ratio $log(\frac{ChlF_{λe_{637}, λm_{730-780}}}{ChlF_{λe_{370}, λm_{730-780}}})$ can be related to a flavinol balance index for certain plants  [\[11\]] [\[12\]]
+* The ratio $\frac{ChlF_{λe_{370}, λm_{730-780}}}{ChlF_{λe_{637}, λm_{680-690}}}$ can be related to a nitrogen balance index for certain plants  [\[11\]] [\[12\]]
+* The ratio $\frac{ChlF_{λe_{515}, λm_{730-780}} * ChlF_{λe_{370}, λm_{730-780}}}{(ChlF_{λe_{637}, λm_{730-780}})^2}$ can be related to a nitrogen balance index for certain plants [\[11\]] [\[12\]]
 
 ## Final Remarks
 Lastly, I wanted to link some content that wasn't worth summarizing here, but instead think those working on the project should at least skim over.
@@ -151,10 +151,10 @@ These papers are for anyone really interested in this topic and are nice supplam
 [//]: # (Fluorescence-Based Versus Reflectance Proximal Sensing of Nitrogen Content)
 [\[11\]]: https://doi.org/10.1016/j.eja.2012.10.011
 
-[//]: # (In field non-invasive sensing of the nitrogen status in hybrid bermudagrass (Cynodon dactylon × C. transvaalensis Burtt Davy) by a fluorescence-based method)
+[//]: # (In field non-invasive sensing of the nitrogen status in hybrid bermudagrass \(Cynodon dactylon × C. transvaalensis Burtt Davy\) by a fluorescence-based method)
 [\[12\]]: http://dx.doi.org/10.1016/j.eja.2014.11.007
 
-[//]: # (A Chlorophyll Fluorescence-based Biofeedback System to Control Photosynthetic Lighting in Controlled Environment Agriculture)
+[//]: # (A Chlorophyll Fluorescence-Based Biofeedback System to Control Photosynthetic Lighting in Controlled Environment Agriculture)
 [\[13\]]: http://dx.doi.org/10.21273/JASHS.141.2.169
 
 [//]: # (Sensors for Measuring Plant Phenotyping: A Review)
