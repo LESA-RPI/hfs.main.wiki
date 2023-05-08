@@ -60,7 +60,9 @@ d_e => distance from the light to the canopy
 
 There is one other thing I need to mention. If you read the other sections of this wiki, you might have noticed something called a flourescence factor. This is another way of giving the value meaning. In the research section I mentioned that the most intuitive measurement of flourescence is photons/m2 (or similar). Well, this is (mostly) what the flourescence factor is. It reflects the percentage of light flouresced by the plant. Determinaton of the equation for this measurement was determined via a computer simulation (also found in this Github). While the equation should work in theory, it has not (yet) been verified via testing. In addition, some of the issues listed below will still cause a great deal of headaches that will likely require some adjustments to this equation. Either way, here is the equation:
 
-	$\frac{reading * \frac{4095}{reading_{max}} * k}{flux_{avg}^2 * distance^2}$
+$\frac{reading * \frac{4095}{reading_{max}} * k}{flux_{avg}^2 * distance^2}$
+
+
 
 ## Canopy Variations
 lambartian source
