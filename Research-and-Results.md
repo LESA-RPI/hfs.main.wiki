@@ -38,7 +38,7 @@ When a plant is exposed to light for a long period of time (multiple minutes), t
 
 ### Non-Photochemical Quenching
 
-The other main reason for a decreased flourescence over time is non-photochemical quenching. This is a phenomenon that causes the photocenters in  [\[5\]].
+The other main reason for a decreased flourescence over time is non-photochemical quenching. This is a phenomenon that causes the photocenters in [\[5\]].
 
 ## Why It Matters
 
@@ -54,46 +54,67 @@ For our purposes, it can also be used as a general indicator of plant health bef
 
 ## Flourometry
 
-Measuring the amount of flourescence coming from a plant can be achieved through a variety of means, but at a fundamental level, the light intensity at the flouresced wavelength must be detected.
-
-
-https://en.wikipedia.org/wiki/Fluorometer
-https://en.wikipedia.org/wiki/Fluorescence_spectroscopy
-https://rpi.app.box.com/file/968122479052 (FUSSy)
-https://rpi.app.box.com/file/967560544943 (what we have)
-https://rpi.app.box.com/file/967557140818 (elsa)
-https://rpi.app.box.com/file/968083969642 (nice diagram of chla)
-https://rpi.app.box.com/file/968103820522 (1 Hz system with nice diagram)
-https://rpi.app.box.com/file/968149773153 (great transient diagram)
-https://rpi.app.box.com/file/968113187879 (comparison of all systems)
-https://rpi.app.box.com/file/967558840009
-https://rpi.app.box.com/file/967559429954
-https://rpi.app.box.com/file/997895969888 (system similar to ours)
-https://rpi.app.box.com/file/997892019962 (amazing overview)
-https://rpi.app.box.com/file/997896142848
-https://rpi.app.box.com/file/997896475824 (good overview of various sensors)
-
-
+Measuring the amount of flourescence coming from a plant can be achieved through a variety of means, but at a fundamental level, the number of photons per unit area the plant flouresces must be detected. Now, in the wild, the intuitive unit of photons/m2 is almost never found. As mentioned earlier, these reported units are instead calibrated to a different scale (such as the PAM-2500 we have) or not calibrated at all (as was the case with the FUSSy) [\[7\]]. At a basic level, flourescence measurements are just a voltage reading from a sensor (camera, photodiode, etc) that completely depends on that sensor's sensitivity along with a variety of other factors [\[8\]] [\[9\]]. 
 
 ## Novel Uses for Flourometry
 
-https://rpi.app.box.com/file/997892490293
-https://rpi.app.box.com/file/997893371336
-https://rpi.app.box.com/file/997891561687
-https://rpi.app.box.com/file/997892404494
-https://rpi.app.box.com/file/968150736498 (biofeedback system)
+There are a good deal of interesting uses and implimentations of flourometry, but sometimes it can be useful to know the basics first. Most devices that any self respecting plant scientist these days uses will likely report values similar to the PAM-2500 we have. While I won't go into detail on how it works, I will reccomend [this](https://link.springer.com/chapter/10.1007/978-94-017-2087-8_13) paper explaining how Pulse Amplitude Modulation (PAM) works. If you are having a hard time finding it (or any other paper I have linked), it can be found [here](https://rpi.app.box.com/file/968083969642) in the past semester's [Box folder](https://rpi.app.box.com/folder/164483789521). A good deal of research exists in this area, and there are so many things an accurate PAM sensor can detect. If you want to delve into this more, [this](https://rpi.app.box.com/file/968125645072) paper gives a brief overview of a ton of different technical parameters for these traditional PAM devices. 
 
+Some interesting implimentations of flourescence include:
+* Integrating flourescence sensors into a biofeedback system [\[13\]]
+* Measuring plant phenotyping [\[14\]]
+* Aid in automtic lawnmowers [\[15\]]
 
+From this point onward, I will be notating the measured flourescence in a different way. The reasoning behind this can be found in the [Design Tips](./Design-Tips) section, but the notation $ChlF_{λe_{600}, λm_{700}}$ indicates the value of a flourescence reading (in any units) at an excitation frequency of 600nm and flourescence measured at 700nm. The following relationships between flourescence and various plant phenomena have been verified by various studies:
 
-Charts like the one in Figure 3 are extremely useful when determining optimal areas to dose
+* The ratio $log(\frac{ChlF_{λe_{n}, λm_{735}}}{ChlF_{λe_{n}, λm_{700}}})$ is a relaible indicator of chorophyll content [\[10\]]
+* The ratio $\frac{ChlF_{λe_{637}, λm_{730-780}}}{ChlF_{λe_{637}, λm_{680-690}}}$ can be related to a chorophyll balance index for certain plants  [\[11\]] [\[12\]]
+* The ratio $\frac{ChlF_{λe_{515}, λm_{730-780}}}{ChlF_{λe_{637}, λm_{730-780}}}$ can be related to a chorophyll balance index for certain plants  [\[11\]] [\[12\]]
+* The ratio $log(\frac{ChlF_{λe_{637}, λm_{730-780}}}{ChlF_{λe_{370}, λm_{730-780}}})$ can be related to a flavinol balance index for certain plants  [\[11\]] [\[12\]]
+* The ratio $\frac{ChlF_{λe_{370}, λm_{730-780}}}{ChlF_{λe_{637}, λm_{680-690}}}$ can be related to a nitrogen balance index for certain plants  [\[11\]] [\[12\]]
+* The ratio $\frac{ChlF_{λe_{515}, λm_{730-780}} * ChlF_{λe_{370}, λm_{730-780}}}{(ChlF_{λe_{637}, λm_{730-780}})^2}$ can be related to a nitrogen balance index for certain plants [\[11\]] [\[12\]]
 
+## Final Remarks
+Lastly, I wanted to link some content that wasn't worth summarizing here, but instead think those working on the project should at least skim over.
 
+[Sensing Crop Nitrogen Status with Fluorescence Indicators](https://doi.org/10.1007/s13593-011-0041-1)
 
-https://rpi.app.box.com/file/967560882971
-https://rpi.app.box.com/file/968051612464 (light absorbtion spectra)
-https://rpi.app.box.com/file/968125645072 (response, traditional parameters and calcs)
+As a review, this article does a wonderful job overviewing the entire flourescence process and it is the one I reccomend the most. There are some amazing diagrams in here as well!
 
+[Chlorophyll Fluorescence in Plant Biology](http://dx.doi.org/10.5772/35111)
 
+Want to know what factors will change flourescence or why it happens? This paper is for you. Absolutely amazing, 10/10.
+
+[The 1-Hz Fluoromoter: A New Approach to Fast and Sensitive Lon-Term Studies of Active Chlorophyll and Environmental Influences](https://doi.org/10.1007/BF02368401)
+
+This paper details what happens to flourescence over long periods of time (1+ seconds), which could be extremely useful to keep in mind while testing. 
+
+[Instrumentation in Developing Chlorophyll Fluorescence Biosensing](https://doi.org/10.3390/s120911853)
+
+This paper gives a similarly good overview of what happens to flourescence over time.
+
+[Automated Monitoring of Greenhouse Crops](http://dx.doi.org/10.1051/agro:2001133)
+
+This paper gives a really good overview of what we want to do!
+
+[Chlorophyll a Fluorescence Induction: Can Just a One-Second Measurement be Used to Quantify Abiotic Stress Responses?](https://doi.org/10.1007/s11099-018-0770-3)
+
+While this paper does get a little technical, it greatly describes what happens in the short interval we want to look at. Abslutely amazing, another 10/10.
+
+### Honorable Mentions
+These papers are for anyone really interested in this topic and are nice supplamental material I didn't want to just throw away.
+
+[Using a Microscale Approach To Rapidly Separate and Characterize Three Photosynthetic Pigment Species from Fern](http://dx.doi.org/10.1021/ed500344c)
+
+[The Fluorescence Transient as a Tool to Characterize and Screen Photosynthetic Samples](https://rpi.app.box.com/file/968125645072)
+
+[Pulse-Amplitude-Modulation (PAM) Fluorometry and Saturation Pulse Method: An Overview](http://dx.doi.org/10.1007/978-1-4020-3218-9_11)
+
+[Comparison of Different Types of Chlorophyll Fluorometers](https://www.researchgate.net/publication/220035751_Comparison_of_different_types_of_chlorophyll_fluorometers)
+
+[Chlorophyll Fluorescence Analysis: A Guide to Good Practiceand Understanding Some New Applications](https://doi.org/10.1093/jxb/ert208)
+
+[Chlorophyll Fluorescence:A Probe of PhotosynthesisIn Vivo](https://doi.org/10.1146/annurev.arplant.59.032607.092759)
 
 [//]: # (References)
 
@@ -116,21 +137,28 @@ https://rpi.app.box.com/file/968125645072 (response, traditional parameters and 
 [\[6\]]: https://doi.org/10.3390/agronomy8100227
 
 [//]: # (References)
-[\[7\]]: ./Research-and-Results
+[\[7\]]: ./Next-Steps
 
-[//]: # (References)
-[\[8\]]: ./Next-Steps
+[//]: #  (PAM-2500 Portable Chlorophyll Fluorometer Handbook)
+[\[8\]]: https://www.walz.com/files/downloads/manuals/pam-2500/PAM_2500_07-2.pdf
 
-[//]: # (References)
-[\[9\]]: ./Next-Steps
+[//]: # ()
+[\[9\]]: https://en.wikipedia.org/wiki/Fluorescence_spectroscopy
 
-[//]: # (References)
-[\[10\]]: ./Next-Steps
+[//]: # (The Chlorophyll Fluorescence Ratio F735/F700 as an Accurate Measure of the Chlorophyll Content in Plants)
+[\[10\]]: https://doi.org/10.1016/S0034-4257(99)00023-1
 
-[//]: # (References)
-[\[11\]]: ./Next-Steps
+[//]: # (Fluorescence-Based Versus Reflectance Proximal Sensing of Nitrogen Content)
+[\[11\]]: https://doi.org/10.1016/j.eja.2012.10.011
 
-[//]: # (References)
+[//]: # (In field non-invasive sensing of the nitrogen status in hybrid bermudagrass (Cynodon dactylon × C. transvaalensis Burtt Davy) by a fluorescence-based method)
+[\[12\]]: http://dx.doi.org/10.1016/j.eja.2014.11.007
 
-[//]: # (Pulse-Amplitude-Modulation Fluorometry and Saturation Pulse Method: An Overview)
-[\[30000\]]: http://dx.doi.org/10.1007/978-1-4020-3218-9_11
+[//]: # (A Chlorophyll Fluorescence-based Biofeedback System to Control Photosynthetic Lighting in Controlled Environment Agriculture)
+[\[13\]]: http://dx.doi.org/10.21273/JASHS.141.2.169
+
+[//]: # (Sensors for Measuring Plant Phenotyping: A Review)
+[\[14\]]: http://dx.doi.org/10.25165/j.ijabe.20181102.2696
+
+[//]: # (A Novel Chlorophyll Fluorescence-BasedApproach for Mowing Area Classification)
+[\[15\]]: https://doi.org/10.1109/JSEN.2020.3032722

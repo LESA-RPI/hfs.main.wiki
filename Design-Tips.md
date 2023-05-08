@@ -45,12 +45,10 @@ $$f(health) = \frac{m(I_1, λ_{e_{1}})}{m(I_2, λ_{e_{2}})}\cdot \frac{ChlF_{1, 
 
 However, there is a better way to notate this. We can say that the ChlF of a measurement at a given excitation wavelength, emission wavelength, and intensity correlates to the health of a plant.
 
-$$f(health) = \frac{m(I_1, λ_{e_{1}})}{m(I_2, λ_{e_{2}})}\cdot \frac{ChlF_{1, λ_{r}}}{ChlF_{2, λ_{r}}}$$
-
+$$f(health) = \frac{ChlF_{I_1, λ_{e_{1}}, λ_{r_{1}}}}{ChlF_{I_2, λ_{e_{2}}, λ_{r_{2}}}}$$
 
 Since the function $f(health)$ has no units, we need an empirical model to describe what certain values of it mean. This is where the research comes into play. Many of these papers will give you the function $m()$ along with what different values $f(health)$ correlates to.
 
-$$f(health) = \frac{ChlF_{I_1, λ_{e_{1}}, λ_{r1}}}{ChlF_{I_2, λ_{e_{2}}, λ_{r2}}}$$
 
 
 All of this to say something really simple: **ratios of flourescence are one of the best ways to give meaning to a normally unitless value**.
