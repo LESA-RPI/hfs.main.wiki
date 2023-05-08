@@ -47,9 +47,7 @@ However, there is a better way to notate this. We can say that the ChlF of a mea
 
 $$f(health) = \frac{ChlF_{I_1, λ_{e_{1}}, λ_{r_{1}}}}{ChlF_{I_2, λ_{e_{2}}, λ_{r_{2}}}}$$
 
-Since the function $f(health)$ has no units, we need an empirical model to describe what certain values of it mean. This is where the research comes into play. Many of these papers will give you the function $m()$ along with what different values $f(health)$ correlates to.
-
-
+Since the function $f(health)$ has no units, we need an empirical model to describe what certain values of it mean. This is where the research comes into play. Many of these papers will give you the function $m()$ along with what different values $f(health)$ correlates to. Those equations can be found in the [research](./Research-and-Results) section.
 
 All of this to say something really simple: **ratios of flourescence are one of the best ways to give meaning to a normally unitless value**.
 
@@ -59,6 +57,10 @@ I => light intensity
 λ_e => excitation wavelength
 dt => time between measurements
 d_e => distance from the light to the canopy
+
+There is one other thing I need to mention. If you read the other sections of this wiki, you might have noticed something called a flourescence factor. This is another way of giving the value meaning. In the research section I mentioned that the most intuitive measurement of flourescence is photons/m2 (or similar). Well, this is (mostly) what the flourescence factor is. It reflects the percentage of light flouresced by the plant. Determinaton of the equation for this measurement was determined via a computer simulation (also found in this Github). While the equation should work in theory, it has not (yet) been verified via testing. In addition, some of the issues listed below will still cause a great deal of headaches that will likely require some adjustments to this equation. Either way, here is the equation:
+
+	$\frac{reading * \frac{4095}{reading_{max}} * k}{flux_{avg}^2 * distance^2}$
 
 ## Canopy Variations
 lambartian source
@@ -92,9 +94,3 @@ response time of the photosystem will cause an offet from our lock in amplifier
 
 ## Species Variations
 lambartian source
-
-# Appendix A - Definitions
-unit descriptions
-
-# Appendix B - Equations
-formulas
