@@ -1,0 +1,20 @@
+Schematic and PCB Check Report
+------------------------------
+
+Report Written:     Monday, September 19, 2022
+Project Path:       D:\research\HFS\documents\sensor\circuit_V1.prj
+Design Path:        D:\research\HFS\documents\sensor\circuit_V1_board_design.pcb
+Design Title:       
+Created:            7/1/2022 3:13:11 PM
+Last Saved:         9/19/2022 2:56:18 PM
+Editing Time:       5293 min
+Units:              thou (precision 3)
+
+
+Checking integrity of Schematic and Pcb designs in project "circuit_V1"
+=======================================================================
+
+The designs are the same.
+
+
+End Of Report.
