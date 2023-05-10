@@ -1,2 +1,2 @@
 
-If you wish to browse the documentation in its full, you can by cloning this repo (`https://github.com/LESA-RPI/hfs.main.wiki.git`) locally and navigating through the `docs/` folder. You can also just download it as a zip file [here](docs/docs.zip).
+If you wish to browse the documentation in its full, you can by cloning this repo (`https://github.com/LESA-RPI/hfs.main.wiki.git`) locally and navigating through the `docs/` folder.
