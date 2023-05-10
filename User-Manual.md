@@ -1,6 +1,12 @@
 # Using the Device
+Follow these simple steps to operate the device!
 
-## Accessing the Server
+1. Plugin the device and turn it on
+2. Point the device at a plant, roughly a half meter away
+3. Dark adapt the plant (optional)
+4. Navigate to the server page and run one of the sensor programs (see below)!
+
+# Accessing the Server
 Assuming the Raspberry PI hosting the server is plugged in and in range to connect to the SLERC3 network, the frontend can be accessed by navigating to the server's webpage and the backend can be accessed via SSH. The IP is usually in the range of `192.168.1.X`, but the exact IP can change each time you unplug the server for an extended period of time. To check which IP the server is using, download an IP scanner tool such as [this one](https://www.advanced-ip-scanner.com/) and look for the device named `biosense1`. Then, to navigate the the frontend, go to `http://192.168.1.X:3000` on your browser. To access the backend, SSH to the server by running `ssh biosense1@192.168.1.X` and entering `biosense1` as the password.
 
 > NOTE: The current working server PI is the one with the label "2"
@@ -81,7 +87,7 @@ sudo python3 /usr/local/src/hfs/bt-central.py
 ```
 
 
-## Accessing the Sensor
+# Accessing the Sensor
 This will either be a quick ten minute thing or the worst expirence of your life. Good luck. 
 
 If you just want to remotely deploy code to a client, look at the guide [here](https://github.com/LESA-RPI/hfs.main/tree/dev-deploy). For this to work, the client must be able to access the SLERC3 network. In addition, it might take a while for it to realize it should update in the first place. Plugging into the device and watching its command line helps greatly (described in the other guide I will link in a second). Just keep trying, we have had to wait 5+ minutes before it actually found the update on boot. 
