@@ -1,6 +1,7 @@
 # Using the Device
 Follow these simple steps to operate the device!
 
+0. Make sure the ESP32 is plugged into the device
 1. Plugin the device and turn it on
 2. Point the device at a plant, roughly a half meter away
 3. Dark adapt the plant (optional)
